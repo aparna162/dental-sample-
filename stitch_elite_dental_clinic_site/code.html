@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite Dental | Dr. Sarah Mitchell</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#002021",
+                        "outline": "#75777e",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#808796",
+                        "surface-container": "#efedf0",
+                        "primary-fixed": "#d7e2ff",
+                        "surface-container-high": "#e9e7ea",
+                        "primary": "#000719",
+                        "background": "#fbf8fc",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c5c6ce",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#89f3f6",
+                        "surface-container-highest": "#e4e2e5",
+                        "on-surface": "#1b1b1e",
+                        "on-primary-fixed-variant": "#374766",
+                        "tertiary": "#030812",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-low": "#f5f3f6",
+                        "surface-bright": "#fbf8fc",
+                        "tertiary-fixed": "#dce2f3",
+                        "inverse-primary": "#b6c7ec",
+                        "on-primary-container": "#7787aa",
+                        "tertiary-container": "#19202c",
+                        "secondary": "#00696c",
+                        "surface": "#fbf8fc",
+                        "tertiary-fixed-dim": "#c0c7d6",
+                        "on-tertiary-fixed-variant": "#404754",
+                        "inverse-on-surface": "#f2f0f3",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#6bd7da",
+                        "on-primary-fixed": "#081b38",
+                        "on-secondary-fixed-variant": "#004f51",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#151c27",
+                        "inverse-surface": "#303033",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#b6c7ec",
+                        "surface-tint": "#4e5e7f",
+                        "surface-dim": "#dbd9dc",
+                        "secondary-container": "#86f0f3",
+                        "primary-container": "#0d1f3c",
+                        "on-secondary-container": "#006e70",
+                        "on-background": "#1b1b1e",
+                        "surface-variant": "#e4e2e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "1.5rem",
+                        "base": "4px",
+                        "margin-mobile": "1rem",
+                        "section-gap": "clamp(4rem, 10vw, 8rem)",
+                        "margin-desktop": "4rem",
+                        "tap-target-min": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Fraunces"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Fraunces"],
+                        "display-lg": ["Fraunces"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["clamp(1.75rem, 5vw, 2.5rem)", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "label-caps": ["0.75rem", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["1rem", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["clamp(1rem, 2vw, 1.125rem)", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["clamp(1.25rem, 3vw, 1.75rem)", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "display-lg": ["clamp(2.5rem, 8vw, 4rem)", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body { overflow-x: hidden; background-color: #ffffff; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background">
+<!-- TopAppBar Navigation -->
+<header class="bg-white/90 backdrop-blur-md text-[#0d1f3c] fixed top-0 w-full z-50 border-b border-[#f4f4f2]">
+<nav class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-[#0d1f3c]">ELITE DENTAL</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-xs font-semibold tracking-wider uppercase text-[#0a9396] transition-colors duration-300" href="#services">Services</a>
+<a class="text-xs font-semibold tracking-wider uppercase text-[#0d1f3c] hover:text-[#0a9396] transition-colors duration-300" href="#about">About</a>
+<a class="text-xs font-semibold tracking-wider uppercase text-[#0d1f3c] hover:text-[#0a9396] transition-colors duration-300" href="#why-us">Why Us</a>
+<button class="bg-[#0d1f3c] text-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:opacity-80 transition-all min-h-[48px]">Book Now</button>
+</div>
+<!-- Mobile Toggle -->
+<button aria-label="Menu" class="md:hidden flex items-center justify-center w-12 h-12">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+</header>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="px-6 md:px-margin-desktop py-section-gap max-w-7xl mx-auto overflow-hidden">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex-1 space-y-8">
+<span class="font-label-caps text-secondary tracking-[0.2em] uppercase">PRECISION IN EVERY SMILE</span>
+<h1 class="font-display-lg text-primary leading-tight">Advanced Dentistry for the Discerning Patient.</h1>
+<p class="font-body-lg text-on-surface-variant max-w-xl">Led by Dr. Sarah Mitchell, we combine surgical precision with clinical excellence to provide Chicago's premier restorative experience.</p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-primary-container text-white px-8 py-4 font-label-caps min-h-tap-target-min hover:opacity-90 transition-all">Schedule Consultation</button>
+<button class="border border-outline-variant text-primary px-8 py-4 font-label-caps min-h-tap-target-min hover:bg-surface-container transition-all">View Services</button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="relative w-full aspect-square md:aspect-auto md:h-[600px] bg-surface-container overflow-hidden">
+<img alt="Modern minimalist dental clinic interior" class="w-full h-full object-cover" data-alt="Ultra-clean modern dental operatory with white medical equipment and large windows overlooking Chicago skyline in soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZK55NrxxXuXfZrHWenTBKjSfhe5R6TZqzuzx3ixX7psIqjQdW8P-abWFPytogu1IgIMvWmUFhs5Hn_0rRcPdnNzNOmV9Etnss-s1HG5qqhqjJfreWT2GHLQ1TCbqpEqVtD0A8PZ4FzPNzdpc3gKWGnOD2WqxiPovIei5gPHtlVxZO9Hz2StrLDsHqJsvr4WHTM1LZGqTcOQp_NSvXnnj-cg61_bst8YqhwVJQdM7vwaZ1ekTKAIkB6ZcCuFvMfdxYMFNzVLCxTno"/>
+</div>
+<!-- Stats Floating Cards -->
+<div class="absolute -bottom-6 -left-6 bg-[#0a9396] text-white p-6 shadow-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="font-label-caps text-[10px] tracking-widest">GOLD MEDALIST</span>
+</div>
+</div>
+<div class="absolute top-12 -right-4 bg-white border border-[#f4f4f2] p-6 hidden md:block">
+<div class="text-primary-container font-headline-sm">1000+</div>
+<div class="font-label-caps text-xs text-on-surface-variant">Successful Implants</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Inspired Grid) -->
+<section class="bg-surface-container-low py-section-gap px-6 md:px-margin-desktop" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-primary mb-4">Clinical Specializations</h2>
+<div class="h-1 w-20 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="dentistry">dentistry</span>
+<h3 class="font-headline-sm text-primary mb-4">Dental Implants</h3>
+<p class="text-on-surface-variant font-body-md">Surgically precise permanent solutions using biocompatible titanium and porcelain components.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-headline-sm text-primary mb-4">Cosmetic Veneers</h3>
+<p class="text-on-surface-variant font-body-md">Hand-crafted porcelain shells designed to mimic natural enamel light reflection and texture.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="radiology">radiology</span>
+<h3 class="font-headline-sm text-primary mb-4">Full Mouth Reconstruction</h3>
+<p class="text-on-surface-variant font-body-md">Comprehensive restorative therapy for complex clinical cases and functional restoration.</p>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="health_and_safety">health_and_safety</span>
+<h3 class="font-headline-sm text-primary mb-4">Advanced Hygiene</h3>
+<p class="text-on-surface-variant font-body-md">Systemic health monitoring integrated with high-precision periodontal maintenance.</p>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="biotech">biotech</span>
+<h3 class="font-headline-sm text-primary mb-4">Laser Dentistry</h3>
+<p class="text-on-surface-variant font-body-md">Minimally invasive soft tissue procedures using cutting-edge diode and Erbium lasers.</p>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-white p-8 border border-[#f4f4f2] hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6 block group-hover:text-secondary" data-icon="orthodontics">orthopedics</span>
+<h3 class="font-headline-sm text-primary mb-4">Elite Orthodontics</h3>
+<p class="text-on-surface-variant font-body-md">Invisalign® and custom clear aligner systems for perfect alignment without compromise.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2" id="about">
+<div class="bg-primary-container text-white p-12 md:p-24 flex flex-col justify-center">
+<span class="font-label-caps text-[#0a9396] mb-6">THE CLINICIAN</span>
+<h2 class="font-headline-md mb-8">Dr. Sarah Mitchell, DDS, MSD</h2>
+<p class="font-body-lg text-on-primary-container mb-8 leading-relaxed">
+                    A graduate of Northwestern University, Dr. Mitchell has dedicated her career to the intersection of oral health and aesthetic symmetry. With over 15 years of surgical experience, she specializes in complex restorative cases that others find challenging.
+                </p>
+<div class="flex items-center gap-6">
+<div class="h-[1px] flex-grow bg-on-primary-container/20"></div>
+<span class="font-label-caps text-xs">BOARD CERTIFIED PROSTHODONTIST</span>
+</div>
+</div>
+<div class="bg-[#f8f8f6] relative min-h-[500px]">
+<img alt="Dr. Sarah Mitchell portrait" class="absolute inset-0 w-full h-full object-cover" data-alt="Professional portrait of a female dentist in white medical coat in a bright clinical environment with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAApZUzGwniolbcyOiQnsHNWlqyQuzicg5qIYkdyEIpfjcbFYo9Y8-Zl-Y06kbhuiGY8ryzBxN9NmOirMlbTLPR-ArALJIT699cSLdqa8O7iW5ekjthqNlPDj5KB_bP0_24TxnviapYFYlHQGZlqYSMd558rhaGjOQSGuVhtF9WQ-OVihhArwgaD6F40q5l8mKYjm3v7seFHHso4IFiEqJ-7haqgxqZFEUwp1LEe0xtEHQPf_OopWQAr6r9NgU_biyM_X5Jblbw1PY"/>
+<!-- Dots pattern overlay -->
+<div class="absolute bottom-8 right-8 w-24 h-24 grid grid-cols-4 gap-4 opacity-20">
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-white py-16 px-6 border-b border-[#f4f4f2]">
+<div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+<div>
+<div class="text-4xl md:text-5xl font-black text-[#0d1f3c]">15<span class="text-[#0a9396]">+</span></div>
+<div class="font-label-caps text-xs mt-2 text-outline">YEARS CLINICAL EXPERIENCE</div>
+</div>
+<div>
+<div class="text-4xl md:text-5xl font-black text-[#0d1f3c]">4.9<span class="text-[#0a9396]">★</span></div>
+<div class="font-label-caps text-xs mt-2 text-outline">AVERAGE PATIENT RATING</div>
+</div>
+<div>
+<div class="text-4xl md:text-5xl font-black text-[#0d1f3c]">250<span class="text-[#0a9396]">k</span></div>
+<div class="font-label-caps text-xs mt-2 text-outline">SMILES TRANSFORMED</div>
+</div>
+<div>
+<div class="text-4xl md:text-5xl font-black text-[#0d1f3c]">0<span class="text-[#0a9396]">%</span></div>
+<div class="font-label-caps text-xs mt-2 text-outline">UNNECESSARY PROCEDURES</div>
+</div>
+</div>
+</section>
+<!-- Why Us Section -->
+<section class="py-section-gap" id="why-us">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="font-headline-md text-center mb-16 text-primary">The Elite Difference</h2>
+<div class="space-y-0">
+<div class="flex flex-col md:flex-row items-center gap-8 py-10 border-b border-[#f4f4f2]">
+<span class="text-5xl font-black text-[#0a9396] opacity-20">01</span>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-[#0d1f3c] mb-2">3D Digital Smile Design</h3>
+<p class="text-on-surface-variant font-body-md">Visualize your results before we ever begin. Our intraoral scanners create a perfect digital twin of your smile.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 py-10 border-b border-[#f4f4f2] bg-[#f8f8f6] -mx-6 px-6">
+<span class="text-5xl font-black text-[#0a9396] opacity-20">02</span>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-[#0d1f3c] mb-2">Hospital-Grade Sterilization</h3>
+<p class="text-on-surface-variant font-body-md">Exceeding all CDC guidelines with medical-grade air filtration and quadruple-verified sterilization protocols.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 py-10 border-b border-[#f4f4f2]">
+<span class="text-5xl font-black text-[#0a9396] opacity-20">03</span>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-[#0d1f3c] mb-2">Concierge Patient Care</h3>
+<p class="text-on-surface-variant font-body-md">One patient at a time. No double-booking. No waiting rooms. Just focused, uninterrupted clinical attention.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 py-10 bg-[#f8f8f6] -mx-6 px-6">
+<span class="text-5xl font-black text-[#0a9396] opacity-20">04</span>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-[#0d1f3c] mb-2">Pain-Free Precision</h3>
+<p class="text-on-surface-variant font-body-md">Using computerized anesthesia delivery and laser techniques to ensure maximum comfort during every stage.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-[#f4f4f2] py-section-gap px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-10 border border-[#f4f4f2] relative">
+<span class="material-symbols-outlined text-[#0a9396] text-5xl absolute -top-4 -left-2 opacity-20" data-icon="format_quote">format_quote</span>
+<p class="font-body-md italic text-[#0d1f3c] mb-8 leading-relaxed">"The level of clinical detail Dr. Mitchell provides is unparalleled. My dental implants look and feel exactly like my natural teeth."</p>
+<div class="font-label-caps text-xs tracking-widest text-outline">DAVID CHEN — ARCHITECT</div>
+</div>
+<div class="bg-white p-10 border border-[#f4f4f2] relative">
+<span class="material-symbols-outlined text-[#0a9396] text-5xl absolute -top-4 -left-2 opacity-20" data-icon="format_quote">format_quote</span>
+<p class="font-body-md italic text-[#0d1f3c] mb-8 leading-relaxed">"Clinical excellence meets a luxury experience. I never thought I would say I look forward to my dental appointments."</p>
+<div class="font-label-caps text-xs tracking-widest text-outline">ELENA RODRIGUEZ — CEO</div>
+</div>
+<div class="bg-white p-10 border border-[#f4f4f2] relative">
+<span class="material-symbols-outlined text-[#0a9396] text-5xl absolute -top-4 -left-2 opacity-20" data-icon="format_quote">format_quote</span>
+<p class="font-body-md italic text-[#0d1f3c] mb-8 leading-relaxed">"After visiting specialists across the country, Dr. Mitchell was the only one who correctly diagnosed my complex bite issues."</p>
+<div class="font-label-caps text-xs tracking-widest text-outline">MARCUS THORNE — ATTORNEY</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="flex flex-col lg:flex-row" id="contact">
+<div class="bg-primary-container text-white p-12 md:p-24 flex-1">
+<h2 class="font-headline-md mb-8">Begin Your Consultation</h2>
+<p class="font-body-lg text-on-primary-container mb-12">Visit our studio in the heart of downtown Chicago for a comprehensive clinical assessment.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#0a9396]" data-icon="location_on">location_on</span>
+<span class="font-label-caps">123 N MICHIGAN AVE, SUITE 400, CHICAGO</span>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#0a9396]" data-icon="call">call</span>
+<span class="font-label-caps">(312) 555-0198</span>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#0a9396]" data-icon="mail">mail</span>
+<span class="font-label-caps">HELLO@ELITEDENTAL.COM</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-12 md:p-24 flex-1 border-t lg:border-t-0 lg:border-l border-[#f4f4f2]">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-outline">FULL NAME</label>
+<input class="w-full border-[#f4f4f2] focus:border-[#0a9396] focus:ring-0 px-0 py-3 font-body-md border-b bg-transparent outline-none transition-colors" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-outline">EMAIL ADDRESS</label>
+<input class="w-full border-[#f4f4f2] focus:border-[#0a9396] focus:ring-0 px-0 py-3 font-body-md border-b bg-transparent outline-none transition-colors" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-outline">SERVICE OF INTEREST</label>
+<select class="w-full border-[#f4f4f2] focus:border-[#0a9396] focus:ring-0 px-0 py-3 font-body-md border-b bg-transparent outline-none transition-colors">
+<option>Restorative Dentistry</option>
+<option>Cosmetic Porcelain</option>
+<option>Dental Implants</option>
+<option>Orthodontics</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-outline">NOTES (OPTIONAL)</label>
+<textarea class="w-full border-[#f4f4f2] focus:border-[#0a9396] focus:ring-0 px-0 py-3 font-body-md border-b bg-transparent outline-none transition-colors" rows="3"></textarea>
+</div>
+<button class="w-full bg-[#0d1f3c] text-white py-5 font-label-caps tracking-[0.2em] hover:opacity-90 transition-all mt-8" type="submit">SEND REQUEST</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#000719] text-white border-t border-white/5">
+<div class="max-w-7xl mx-auto px-8 py-20 text-center md:text-left">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16">
+<div class="space-y-6">
+<div class="text-2xl font-black tracking-tighter">ELITE DENTAL</div>
+<p class="text-slate-400 font-body-md text-sm leading-relaxed">Defining the standard for high-end dental healthcare through surgical precision and aesthetic mastery.</p>
+</div>
+<div class="space-y-4">
+<div class="font-label-caps text-[11px] text-secondary tracking-widest">NAVIGATION</div>
+<ul class="space-y-3">
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#services">Clinical Services</a></li>
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#about">The Specialist</a></li>
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#why-us">Technology</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="font-label-caps text-[11px] text-secondary tracking-widest">PATIENTS</div>
+<ul class="space-y-3">
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#">New Patient Forms</a></li>
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#">Financing Options</a></li>
+<li><a class="text-slate-400 hover:text-white transition-all text-sm font-body-md" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="font-label-caps text-[11px] text-secondary tracking-widest">CONNECT</div>
+<div class="flex justify-center md:justify-start gap-4">
+<button class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="share">share</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera">photo_camera</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-white/5 text-center">
+<p class="font-label-caps text-[10px] tracking-widest text-slate-500">© 2024 ELITE DENTAL. CLINICAL EXCELLENCE DEFINED.</p>
+</div>
+</div>
+</footer>
+</body></html>
